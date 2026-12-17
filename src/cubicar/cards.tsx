@@ -78,7 +78,7 @@ export const ResponsibleRow = ({ responsible, value, onChange }: { responsible?:
       </span>
       <span className="flex items-center gap-1 text-xs text-muted-foreground">
         <LockIcon />
-        lo pone Lilachat
+        lo pone Obrix
       </span>
     </div>
   ) : (

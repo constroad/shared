@@ -22,7 +22,7 @@ describe('CubicageEditor', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Cuadrado' }));
 
     expect(screen.getByText('Ana')).toBeTruthy();
-    expect(screen.getByText('lo pone Lilachat')).toBeTruthy();
+    expect(screen.getByText('lo pone Obrix')).toBeTruthy();
     expect(screen.queryByLabelText('Responsable')).toBeNull();
     expect((screen.getByLabelText('Placa') as HTMLInputElement).disabled).toBe(false);
   });
